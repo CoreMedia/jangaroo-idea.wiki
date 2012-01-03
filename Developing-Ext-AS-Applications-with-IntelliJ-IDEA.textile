@@ -1,15 +1,15 @@
 h1. Developing Ext AS Applications with IntelliJ IDEA
 
-Ext AS language and tools are described on the "Jangaroo Tools Wiki Ext AS page"(/CoreMedia/jangaroo-tools/wiki/Ext-AS).
+Ext AS language and tools are described on the "Jangaroo Tools Wiki Ext AS page":/CoreMedia/jangaroo-tools/wiki/Ext-AS.
 Here, we describe how to use IntelliJ IDEA Ultimate Edition as IDE for Ext AS development.
 
 Ext AS consists of two main aspects: Wrting your Ext JS code in ActionScript to create an application from code, and writing declarative components in a new XML language called EXML instead of JSON. Both pursue the goal of stronger (static) typing, allowing to provide much better tool support (code completion, documentation lookup, code navigation, error and potential bug analysis).
 
 h2. Developing an Ext JS Application in ActionScript
 
-This description is based on [[Developing Jangaroo Applications with IntelliJ IDEA]], since it tackles how to develop general Jangaroo / ActionScript applications with IDEA. It is also assumed that you know the "basics of EXML"(https://github.com/CoreMedia/jangaroo-tools/wiki/Ext-AS).
+This description is based on [[Developing Jangaroo Applications with IntelliJ IDEA]], since it tackles how to develop general Jangaroo / ActionScript applications with IDEA. It is also assumed that you know the "basics of EXML":/CoreMedia/jangaroo-tools/wiki/Ext-AS.
 
-After having set up IDEA as described in [[Developing Jangaroo Applications with IntelliJ IDEA]], just add a dependency to @ext-as@ to your @pom.xml@ as described in [[Ext AS]], and you can start coding Ext AS applications. However, an even quicker start can be achieved by cloning or copying the [[Ext AS Quickstart project from github|TODO]], as described on the "Jangaroo Tools Wiki Ext AS page"(/CoreMedia/jangaroo-tools/wiki/Ext-AS). If you are not familiar with using IDEA to fetch projects from git(hub), you find a detailed description (only for another project) in [[Developing Jangaroo Applications with IntelliJ IDEA]].
+After having set up IDEA as described in [[Developing Jangaroo Applications with IntelliJ IDEA]], just add a dependency to @ext-as@ to your @pom.xml@ as described in [[Ext AS]], and you can start coding Ext AS applications. However, an even quicker start can be achieved by cloning or copying the [[Ext AS Quickstart project from github|TODO]], as described on the "Jangaroo Tools Wiki Ext AS page":/CoreMedia/jangaroo-tools/wiki/Ext-AS. If you are not familiar with using IDEA to fetch projects from git(hub), you find a detailed description (only for another project) in [[Developing Jangaroo Applications with IntelliJ IDEA]].
 
 The quick start application @hello-world@ contains all basic elements an Ext AS application requires:
 * a Maven POM using the @jangaroo-maven-plugin@ and with a dependency on @ext-as@

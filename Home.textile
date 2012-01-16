@@ -34,6 +34,7 @@ Since we have been working on the Jangaroo IDEA plugins for quite some time, in 
 * "*Jangaroo 0.9*":http://plugins.intellij.net/plugin/?idea&id=6465: a single plugin for both AS3-to-JS compilation and EXML support that can handle all 0.9.x Jangaroo Tools versions
 ** _IDEA versions_: 10 and 11
 ** _Jangaroo versions_: 0.9.x
+** "_Release notes_":Release-Notes
 * "*Jangaroo*":http://plugins.intellij.net/plugin/?idea&id=6271: a single plugin for both AS3-to-JS compilation and EXML support
 ** _IDEA versions_: 10 and 11 (not thoroughly tested)
 ** _Jangaroo versions_: 0.8.6

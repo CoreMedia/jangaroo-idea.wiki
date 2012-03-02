@@ -1,5 +1,12 @@
 h1. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.8
+
+03/02/2012
+
+* Update to jangaroo-tools API 0.9.11 (only updated @exml.xsd@)
+* Added hidden feature to get JavaScript language injection for CoreMedia-internal UI test framework "SITH"
+
 h3. Version 0.7
 
 02/15/2012

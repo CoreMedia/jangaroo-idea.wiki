@@ -1,5 +1,13 @@
 h1. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.9
+
+03/17/2012
+"download":http://plugins.intellij.net/plugin/?action=download&id=10971
+
+* Update to jangaroo-tools API 0.9.12
+* Plugin now can cope with the new possibility that EXML files only generate a config class, no target class.
+
 h3. Version 0.8
 
 03/02/2012

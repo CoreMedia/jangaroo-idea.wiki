@@ -72,7 +72,7 @@ IDEA imports the project and updates its indexes.
 
 h2. Building the Project
 
-Jangaroo's multi-module [[build process|Maven Build Process]] is based on Maven for managing dependencies and downloading the corresponding artifacts. Because IDEA's incremental build process could not easily be extended to support the Jangaroo extensions, _you have to build via Maven once before building with IDEA_. IDEA plus Jangaroo plugin do _not_ support the full build process, but only what's necessary to update resources and debuggable JavaScripts after AS3 code changes in the project's modules. Thus, you also have to build via Maven if you use SNAPSHOT versions of external modules.
+Jangaroo's multi-module "build process":https://github.com/CoreMedia/jangaroo-tools/wiki/Maven-Build-Process is based on Maven for managing dependencies and downloading the corresponding artifacts. Because IDEA's incremental build process could not easily be extended to support the Jangaroo extensions, _you have to build via Maven once before building with IDEA_. IDEA plus Jangaroo plugin do _not_ support the full build process, but only what's necessary to update resources and debuggable JavaScripts after AS3 code changes in the project's modules. Thus, you also have to build via Maven if you use SNAPSHOT versions of external modules.
 
 h3. Building via Maven from IDEA
 
@@ -86,7 +86,7 @@ You can now open the file @jangaroo-quickstart/my-joo/my-joo-app/target/my-joo-a
 
 After changing any source file, you can rebuild the whole project via Maven and reload the application in the browser. You may have to clear the browser cache to see your changes.
 
-IDEA's Maven window even lets you run specific goals of the Jangaroo Maven plugin, which is in some cases much faster than running the whole build process. For example, you find the @war-package@ goal of the @my-app@ module in the "Maven Projects" window's tree under "@my-joo-app@ > Plugins > @jangaroo@ > @jangaroo:war-package@". You can run this goal just like the @install@ goal by clicking the "Run Maven Build" button. For details on what the different Jangaroo Maven goals do, see [[Maven Build Process]].
+IDEA's Maven window even lets you run specific goals of the Jangaroo Maven plugin, which is in some cases much faster than running the whole build process. For example, you find the @war-package@ goal of the @my-app@ module in the "Maven Projects" window's tree under "@my-joo-app@ > Plugins > @jangaroo@ > @jangaroo:war-package@". You can run this goal just like the @install@ goal by clicking the "Run Maven Build" button. For details on what the different Jangaroo Maven goals do, see "Maven Build Process":https://github.com/CoreMedia/jangaroo-tools/wiki/Maven-Build-Process.
 
 !IDEA-Plugin-Jangaroo-Language-Maven-war-package.png(Calling Jangaroo's Maven goal 'war-package' from IDEA)!
 
@@ -98,7 +98,7 @@ h3. Building With IDEA's Incremental Build Process
 
 Rebuilding the whole project on every change is quite cumbersome and takes too long. This is where IDEA's incremental build process comes in. It is invoked "Build | Make project" or by the keyboard shortcut @Strg+F9@. While on first invocation, an IDEA build run may not seem much faster than the Maven one, every following "Make Project" only compiles (and copies) files that have been changed, resulting in a lightning-fast turn-around!
 
-There is one important thing: to be able to recompile and update single files, the incremental build process implemented by the Jangaroo Language IDEA plugin relies on Jangaroo's debug mode (see [[Maven Build Process]] and the [[Debugging Tutorial|http://www.jangaroo.net/tutorial/debugging/]]. In debug mode, every JavaScript file resulting from an ActionScript file is loaded into the browser separately. To activate debug mode, always make sure to add @#joo.debug@ to the URL of your Jangaroo application. For the example project, assuming you use Windows and placed your project in @C:\tmp@, the debug-enabled URL would be
+There is one important thing: to be able to recompile and update single files, the incremental build process implemented by the Jangaroo Language IDEA plugin relies on Jangaroo's debug mode (see "Maven Build Process":https://github.com/CoreMedia/jangaroo-tools/wiki/Maven-Build-Process and the [[Debugging Tutorial|http://www.jangaroo.net/tutorial/debugging/]]. In debug mode, every JavaScript file resulting from an ActionScript file is loaded into the browser separately. To activate debug mode, always make sure to add @#joo.debug@ to the URL of your Jangaroo application. For the example project, assuming you use Windows and placed your project in @C:\tmp@, the debug-enabled URL would be
 
 @file:///C:/tmp/jangaroo-quickstart/my-joo/my-joo-app/target/my-joo-app-0.1-SNAPSHOT/index.html#joo.debug@
 
@@ -128,7 +128,7 @@ h2. Inspecting and Changing Jangaroo Application Build Settings
 
 Similar to Jangaroo compiler settings, Jangaroo packaging settings are also imported from the Maven POM and can also be inspected and changed through IDEA's user interface.
 
-Each Jangaroo module, i.e. each IDEA module with a Jangaroo facet, produces so-called "Jangaroo packaging output". This corresponds to the temporary module output documented on the [[Maven Build Process]] page. A Jangaroo application is a special IDEA module: it contains both a Web facet and a Jangaroo facet. Modules with a Web facet also produce packaging output.
+Each Jangaroo module, i.e. each IDEA module with a Jangaroo facet, produces so-called "Jangaroo packaging output". This corresponds to the temporary module output documented on the "Maven Build Process":https://github.com/CoreMedia/jangaroo-tools/wiki/Maven-Build-Process page. A Jangaroo application is a special IDEA module: it contains both a Web facet and a Jangaroo facet. Modules with a Web facet also produce packaging output.
 
 Starting with version 10, IDEA has adopted Maven's notion of an _artifact_. An artifact is a file that contains the assembled module output. Again in the "Project Structure" dialog, IDEA shows a list of all the project's artifacts when selecting "Artifacts" on the left-hand side. For every Web module, IDEA automatically creates two artifacts: one of type "Web Application: Exploded" ("war exploded"), the other of type "Web Application: Archived" ("war"). The latter is nothing but a ZIP of the former one. When you select the exploded Web application artifact, IDEA shows you the "recipe" from which module packaging output the artifacts is assembled (see screen shot). So here you can see which resources and compilation results from Jangaroo library modules are copied into the Web application output.
 

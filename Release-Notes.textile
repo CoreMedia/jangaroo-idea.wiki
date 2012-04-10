@@ -1,5 +1,13 @@
 h1. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.12
+
+04/10/2012
+"download":http://plugins.intellij.net/plugin/?action=download&id=11094
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.12
+
+* Update to jangaroo-tools API 0.9.14 (needed for new public API utility function)
+
 h3. Version 0.11
 
 03/29/2012
@@ -7,7 +15,7 @@ h3. Version 0.11
 "fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.11
 
 * added type checking for EXML attributes through improved language injection
-* added language injection for <exml:description>
+* added language injection for @<exml:description>@
 
 h3. Version 0.10
 
@@ -16,7 +24,7 @@ h3. Version 0.10
 "fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.10
 
 * Update to jangaroo-tools API 0.9.13 (only updated @exml.xsd@)
-* added support for <exml:object>, <exml:annotation>, fixed <exml:cfg type="*">
+* added support for @<exml:object>@, @<exml:annotation>@, fixed @<exml:cfg type="*">@
 
 h3. Version 0.9
 

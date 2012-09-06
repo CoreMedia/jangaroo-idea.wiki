@@ -1,5 +1,11 @@
 h2. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.18
+
+09/06/2012
+"download":http://plugins.intellij.net/plugin/download?pr=&updateId=11814
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.18
+
 h3. Version 0.17
 
 09/03/2012

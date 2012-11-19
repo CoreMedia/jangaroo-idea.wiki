@@ -1,5 +1,14 @@
 h2. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.21
+
+11/19/2012
+"download":http://plugins.jetbrains.com/plugin/download?pr=&updateId=12203
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.21
+
+* Update to jangaroo-tools API 1.0.0 / 2.0.3 (new exml.xsd + utility functions)
+
+
 h3. Version 0.20
 
 11/02/2012

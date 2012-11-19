@@ -103,7 +103,7 @@ There is one important thing: to be able to recompile and update single files, t
 @file:///C:/tmp/jangaroo-quickstart/my-joo/my-joo-app/target/my-joo-app-0.1-SNAPSHOT/index.html#joo.debug@
 
 In detail, the Jangaroo Language IDEA plugin adds support for two things that happen when you build via IDEA:
-# For each changed @*.as3@ file under a source root of a module with a Jangaroo facet, Jangaroo's ActionScript-to-JavaScript compiler is invoked and creates or updates the corresponding JavaScript files in the module output directory configured in the Jangaroo Facet.
+# For each changed @*.as@ file under a source root of a module with a Jangaroo facet, Jangaroo's ActionScript-to-JavaScript compiler is invoked and creates or updates the corresponding JavaScript files in the module output directory configured in the Jangaroo Facet.
 # All changed resources of a Jangaroo module (this includes the output of the compiler from step one!) are updated in the Web application output directory.
 
 The second step is not applicable for very simple Jangaroo projects that just consist of a single module that contains the Jangaroo code _and_ the Web application, because there, the compiler generates JavaScript code directly into the Web output directory. But for multi-module projects (like the example project used here), code is generated into the module output directory first, and then copied into every Web application module that uses this module (just one in the example). See section "Inspecting and Changing Jangaroo Application Build Settings" for details.

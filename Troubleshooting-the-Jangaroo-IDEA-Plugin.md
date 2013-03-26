@@ -6,7 +6,7 @@ Almost everybody should use version **Jangaroo 0.9** and ignore all the other ve
 # Errors after updating
 
 If you see errors or exceptions related to the Jangaroo IDEA Plugin after updating to the latest plugin version or the latest IDEA version, try the following:
-* When using **IDEA 12**, it is important to switch off the project compiler setting _Use external build_. If this option is set, the Jangaroo compiler is not invoked, because it does not yet implement IDEA's new _external build_ API. Note that this is a project setting, so you have to uncheck this option for every project.
+* When using **IDEA 12**, it is important to switch off the setting _Use external build_ under Settings/ Project Settings/ Compiler. If this option is set, the Jangaroo compiler is not invoked, because it does not yet implement IDEA's new _external build_ API. Note that this is a project setting, so you have to uncheck this option for every project.
 * If you import the whole project from Maven (as recommended), you can safely delete all Jangaroo and EXML facets, all Jangaroo SDKs and all IDEA "artifacts". After re-import, all needed items will re-appear and then should work.
 
 # Changes in IDEA are not visible in the browser

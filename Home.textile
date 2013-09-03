@@ -27,21 +27,14 @@ While we used to provide a separate IDEA plugin for Ext AS development, we later
 * [[Developing Jangaroo Applications with IntelliJ IDEA]]
 * [[Developing Ext AS Applications with IntelliJ IDEA]]
 
-h2. Plugins Overview
+h2. Outdated Jangaroo IDEA Plugins
 
-Since we have been working on the Jangaroo IDEA plugins for quite some time, in the meantime there are a number of plugins, which can be a bit confusing at first sight. Essentially, there now is one consolidated plugin called _Jangaroo 0.9_ that can be used to invoke any 0.9.x Jangaroo compiler. For people who are stuck with older versions, here is an overview of all Jangaroo IDEA plugins that are still available.
+There now is one consolidated plugin in the JetBrains Plugin Repository called "*Jangaroo 0.9*":http://plugins.intellij.net/plugin/?idea&id=6465 that can be used to work with any 0.9.x, 1.0.x, and 2.0.x Jangaroo Tools release.
 
-* "*Jangaroo 0.9*":http://plugins.intellij.net/plugin/?idea&id=6465: a single plugin for both AS3-to-JS compilation and EXML support that can handle all 0.9.x Jangaroo Tools versions
-** _IDEA versions_: 10 and 11
-** _Jangaroo versions_: 0.9.x and up (including 2.0-preview-x)
-** [[Release-Notes]]
-* "*Jangaroo*":http://plugins.intellij.net/plugin/?idea&id=6271: a single plugin for both AS3-to-JS compilation and EXML support
-** _IDEA versions_: 10 and 11 (not thoroughly tested)
-** _Jangaroo versions_: 0.8.6
-* "*Jangaroo Language*":http://plugins.intellij.net/plugin/?idea&id=4281 and "*Jangaroo EXML*":http://plugins.intellij.net/plugin/?idea&id=4522: two separate plugins for Jangaroo AS3-to-JS compilation and EXML support
-** _IDEA versions_: 9 and 10
-** _Jangaroo versions_: up to 0.8.3. You have to install the IDEA plugin version matching the desired Jangaroo version. The IDEA plugin version starts with the IDEA version (9 or 10), the next three numbers are the bundled Jangaroo version (e.g. 0.8.1), then follows the IDEA plugin build number (e.g. 1), resulting in a five-part version number (e.g. 10.0.8.1.1).
+CoreMedia customers who still use older versions (CM6 / Studio 1.x) can access an "archive of all available Jangaroo IDEA plugins":https://releases.coremedia.com/jangaroo/overview/archive.html.
 
-Again, the recommended plugin is *Jangaroo 0.9*. Note that this plugin is _not_ compatible with older Jangaroo Tools versions (e.g. 0.8.6). If you need to use an older Jangaroo Tools version, you have to use the old plugin(s) (and probably also an old IDEA version).
+*Important:* Please _uninstall_ all outdated Jangaroo and EXML IDEA plugins before installing "Jangaroo 0.9".
 
-Important: you can _install_ all of the above plugins at the same time, but always take care that _only one_ of them is _enabled_ (and the others are disabled). (In this formula, _Jangaroo Language_ plus _Jangaroo EXML_ count as one, as they complement each other to provide the functionality of any of the two new plugins.) Note that changing the enabled status of a plugin (just as installing a plugin) requires an IDEA restart.
+h2. Release Notes
+
+See [[Release-Notes]].

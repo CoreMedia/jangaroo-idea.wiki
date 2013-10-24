@@ -3,10 +3,30 @@ If you have trouble working with the Jangaroo IDEA Plugin, please consider the f
 # Version
 Almost everybody should use version **Jangaroo 0.9** and ignore all the other versions available in the Jetbrains IDEA Plugin repository. These will be removed soon.
 
+# Copy Errors During Build
+
+**Symptom:** During Build / Make Project, the build stops with an error like this one:
+
+```
+Error copying <source-folder>/com/acme/Foo.as to <target-folder>/classes/com/acme/Foo.as:
+<source-folder>/com/acme/Foo.as (No such file or directory)     
+```
+
+**Solution:**
+* Open "Settings / Compiler"
+* Check that your "Resource patterns" use the new negated patterns like ``!?*.java``
+* Add negative resource patterns for ActionScript, EXML, and MXML, i.e. append ``;!?*.as;!?*.exml;!?.mxml``.
+* **Important**: This is a project setting, and as such, has to be repeated for every new IDEA project using Jangaroo.
+
+**Evaluation:**
+IDEA makes no distinction between source- and resource-folders. Thus, you have to configure patterns for resources. These patterns used to be white-lists (which file names are resources?), but can now also be black-lists (which file names are sources and should not be copied?), using the new negation operator ``!``. With IDEA 12, the default resource pattern was changed to utilize the negation operator. However, the new default pattern does not contain rules for ActionScript source files, and thus IDEA 12 (in its default configuration) tries to copy ActionScript source files as if they were resources.
+This combined with the Jangaroo compiler generating ActionScript sources on the fly (from EXML) leads to the problem, and it is resolved by telling IDEA not to treat ActionScript source files as resources.
+We hope to integrate this configuration into a future version of the Jangaroo IDEA plugin, making the manual configuration obsolete.
+
 # Errors after updating
 
 If you see errors or exceptions related to the Jangaroo IDEA Plugin after updating to the latest plugin version or the latest IDEA version, try the following:
-* When using **IDEA 12**, it is important to switch off the setting _Use external build_ under Settings/ Project Settings/ Compiler. If this option is set, the Jangaroo compiler is not invoked, because it does not yet implement IDEA's new _external build_ API. Note that this is a project setting, so you have to uncheck this option for every project.
+* When using **IDEA 12**, it is important to switch off the setting _Use external build_ under Settings/ Project Settings/ Compiler. If this option is set, the Jangaroo compiler is not invoked, because it does not yet implement IDEA's new _external build_ API. **Important:** Note that this is a project setting, so you have to uncheck this option for every new IDEA project using Jangaroo.
 * If you import the whole project from Maven (as recommended), you can safely delete all Jangaroo and EXML facets, all Jangaroo SDKs and all IDEA "artifacts". After re-import, all needed items will re-appear and then should work.
 
 # Changes in IDEA are not visible in the browser

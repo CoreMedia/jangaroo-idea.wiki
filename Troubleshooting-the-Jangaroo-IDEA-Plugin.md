@@ -1,7 +1,7 @@
 If you have trouble working with the Jangaroo IDEA Plugin, please consider the following advice.
 
 # Version
-Almost everybody should use version **Jangaroo 0.9** and ignore all the other versions available in the Jetbrains IDEA Plugin repository. These will be removed soon.
+Almost everybody should use version **Jangaroo 0.9** (the only version still available in the Jetbrains IDEA Plugin repository). If you are a CoreMedia customer and think you need an old version of the plugin, please contact CoreMedia support.
 
 # Copy Errors During Build
 

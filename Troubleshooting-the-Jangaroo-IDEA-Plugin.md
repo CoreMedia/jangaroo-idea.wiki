@@ -15,7 +15,7 @@ Error copying <source-folder>/com/acme/Foo.as to <target-folder>/classes/com/acm
 **Solution:**
 * Open "Settings / Compiler"
 * Check that your "Resource patterns" use the new negated patterns like ``!?*.java``
-* Add negative resource patterns for ActionScript, EXML, and MXML, i.e. append ``;!?*.as;!?*.exml;!?.mxml``.
+* Add negative resource patterns for ActionScript, EXML, and MXML, i.e. append ``;!?*.as;!?*.exml;!?*.mxml``.
 * **Important**: This is a project setting, and as such, has to be repeated for every new IDEA project using Jangaroo.
 
 **Evaluation:**

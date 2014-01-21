@@ -1,8 +1,7 @@
 If you have trouble working with the Jangaroo IDEA Plugin, please consider the following advice.
 
 # IDEA Versions
-The Jangaroo Plugin is currently **not compatible with IDEA 13**. Please use IDEA 10.5, 11.x or 12.x
-until we provide an update soon. For IDEA 12, mind the advice to switch off the setting _Use external build_ under Settings/ Project Settings/ Compiler for each project (details see below).
+The Jangaroo Plugin comes in two version: one for IDEA 13 (currently 0.26) and one for IDEA 10.5, 11.x or 12.x (currently 0.24). For IDEA 12, mind the advice to switch off the setting _Use external build_ under Settings/ Project Settings/ Compiler for each project (details see below).
 
 # Plugin Version
 Almost everybody should use the Jangaroo IDEA Plugin version **Jangaroo 0.9** (the only version still available in the Jetbrains IDEA Plugin repository). If you are a CoreMedia customer and think you need an old version of the plugin, please contact CoreMedia support.
@@ -15,6 +14,8 @@ Almost everybody should use the Jangaroo IDEA Plugin version **Jangaroo 0.9** (t
 Error copying <source-folder>/com/acme/Foo.as to <target-folder>/classes/com/acme/Foo.as:
 <source-folder>/com/acme/Foo.as (No such file or directory)     
 ```
+
+**Applies to:** IDEA 12 and below
 
 **Solution:**
 * Open "Settings / Compiler"
@@ -30,7 +31,6 @@ We hope to integrate this configuration into a future version of the Jangaroo ID
 # Errors after updating
 
 If you see errors or exceptions related to the Jangaroo IDEA Plugin after updating to the latest plugin version or the latest IDEA version, mind the following:
-* The Jangaroo IDEA Plugin is not yet compatible with **IDEA 13** (see above).
 * When using **IDEA 12**, it is important to switch off the setting _Use external build_ under Settings/ Project Settings/ Compiler. If this option is set, the Jangaroo compiler is not invoked, because it does not yet implement IDEA's new _external build_ API. **Important:** Note that this is a project setting, so you have to uncheck this option for every new IDEA project using Jangaroo.
 * If you import the whole project from Maven (as recommended), you can safely delete all Jangaroo and EXML facets, all Jangaroo SDKs and all IDEA "artifacts". After re-import, all needed items will re-appear and then should work.
 

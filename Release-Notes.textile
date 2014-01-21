@@ -1,5 +1,21 @@
 h2. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.26
+
+01/20/2014
+
+*Update for IDEA 13*
+
+Note that finding usages of an EXML file no longer works in the IDEA 13 version of Jangaroo IDEA Plugin. Instead, you have to go to the XSD declaration or one usage of the corresponding EXML element and "Find Usages" there.
+
+To compensate for that, several new navigation features come with this plugin update (see "fixed issues" below).
+
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.26
+
+h3. Version 0.25
+
+_internal beta for IDEA 13_
+
 h3. Version 0.24
 
 04/05/2013

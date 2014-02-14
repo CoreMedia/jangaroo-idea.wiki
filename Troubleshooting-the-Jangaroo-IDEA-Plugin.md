@@ -6,6 +6,18 @@ The Jangaroo Plugin comes in two version: one for IDEA 13 (currently 0.26) and o
 # Plugin Version
 Almost everybody should use the Jangaroo IDEA Plugin version **Jangaroo 0.9** (the only version still available in the Jetbrains IDEA Plugin repository). If you are a CoreMedia customer and think you need an old version of the plugin, please contact CoreMedia support.
 
+# Broken Dependencies After Maven Import
+
+**Symptom:** After importing a project from Maven, all dependencies are broken and IDEA
+says it cannot find `somelibrary.jangaroo`.
+
+**Applies to:** IDEA 13 with Jangaroo 0.x / 1.x
+
+**Solution:**
+* Open "Settings / Maven / Importing"
+* Uncheck "Use Maven 3 to import project"
+* In "Maven Projects" panel, click "Reimport All Maven Projects"
+
 # Copy Errors During Build
 
 **Symptom:** During Build / Make Project, the build stops with an error like this one:

@@ -1,6 +1,6 @@
 h1. Jangaroo IDEA Plugin Wiki
 
-!>http://www.jangaroo.net/contentblob/1674/jooley/data(Jooley)!
+!>https://github.com/CoreMedia/jangaroo-tools/wiki/site/img/jooley.png(Jooley)!
 
 Welcome to the Jangaroo IDEA Plugin Wiki. Here, you find all information about the IDEA Plugin dedicated to integrating [[Jangaroo|http://www.jangaroo.net]] into IntelliJ IDEA.
 

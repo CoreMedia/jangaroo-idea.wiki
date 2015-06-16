@@ -1,5 +1,13 @@
 h2. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.33
+
+06/15/2015
+
+Support for new EXML features.
+
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.33
+
 h3. Version 0.32
 
 04/16/2015

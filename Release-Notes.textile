@@ -1,6 +1,22 @@
 h2. Jangaroo 0.9 IDEA Plugin Release Notes
 
+h3. Version 0.35
+
+11/23/2015
+
+Same as 0.34, but for IDEA 15. Due to incompatible IDEA changes, IDEA 14 users receive version 0.34 and IDEA 15 users receive version 0.35, both with the same feature set.
+
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.35
+
+h3. Version 0.34
+
+11/23/2015
+
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.34
+
 h3. Version 0.33
+
+"fixed issues":http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.33
 
 06/15/2015
 

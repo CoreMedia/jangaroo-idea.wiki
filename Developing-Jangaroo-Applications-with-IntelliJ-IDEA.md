@@ -26,7 +26,7 @@ Invoke IDEA's plugin manager, either through the button on the top right of the 
 
 Select "Jangaroo 0.9" and hit the "Download and Install" button. You will have to restart IDEA for the plugin to install (alas, it's not Eclipse).
 
-!IDEA-Plugin-Jangaroo-0.9-install.png(Installing the Jangaroo 0.9 plugin in IntelliJ IDEA 11)!
+![Installing the Jangaroo 0.9 plugin in IntelliJ IDEA 11](IDEA-Plugin-Jangaroo-0.9-install.png)
 
 Only after having installed the plugin, importing a Jangaroo Maven project ends with the expected result. (Without the plugin, IDEA does not import libraries correctly.)
 

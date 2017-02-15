@@ -78,7 +78,7 @@ Jangaroo's multi-module [build process](https://github.com/CoreMedia/jangaroo-to
 
 IDEA offers excellent Maven support. In a project imported from a Maven POM, you can browse the project, its modules, the Maven plugins and their goals in the "Maven Projects" window. To build the whole example project, select "`my-joo` > Lifecycle > `install`", then click the green 'play' button with the tooltip "Run Maven Build".
 
-!IDEA-Plugin-Jangaroo-Language-Maven-install.png(Calling Maven from IDEA)!
+![Calling Maven from IDEA](IDEA-Plugin-Jangaroo-Language-Maven-install.png)
 
 The Maven build process is started and you can watch its progress in the "Run" console window output. The output should end with `BUILD SUCCESS`.
 
@@ -88,7 +88,7 @@ After changing any source file, you can rebuild the whole project via Maven and 
 
 IDEA's Maven window even lets you run specific goals of the Jangaroo Maven plugin, which is in some cases much faster than running the whole build process. For example, you find the `war-package` goal of the `my-app` module in the "Maven Projects" window's tree under "`my-joo-app` > Plugins > `jangaroo` > `jangaroo:war-package`". You can run this goal just like the `install` goal by clicking the "Run Maven Build" button. For details on what the different Jangaroo Maven goals do, see [Maven Build Process](https://github.com/CoreMedia/jangaroo-tools/wiki/Maven-Build-Process).
 
-!IDEA-Plugin-Jangaroo-Language-Maven-war-package.png(Calling Jangaroo's Maven goal 'war-package' from IDEA)!
+![Calling Jangaroo's Maven goal 'war-package' from IDEA](IDEA-Plugin-Jangaroo-Language-Maven-war-package.png)
 
 If you run some Maven goal(s) over and over again, it comes in handy that IDEA lets you store this call in a "Run Configuration". Just right-click the desired goal and chose "Create '<goal>'...". In the dialog that appears, you can do all kinds of Maven settings corresponding to command line options of the `mvn` tool, but for now, just confirm by clicking "OK". The new Run Configuration appears in drop down box in the center of the top toolbar. The green arrow next to it re-runs the currently selected Run Configuration, here, your Maven build, and can be invoked with the keyboard shortcut `Shift+F10`.
 
@@ -116,9 +116,9 @@ However, if you want to check the settings or set up a Jangaroo project without 
 
 There are two views on the project's (Jangaroo) facets: One is opened by selecting "Modules" and clicking the `+` handle (first screen shot), the second by selecting "Facets" and clicking the `+` handle (second screen shot). Note that the `my-joo-app` module has a Jangaroo facet in addition to a Web facet, while the `my-joo-lib` module only has a Jangaroo facet. The IDEA Web Help provides more [[information on facets|http://www.jetbrains.com/idea/webhelp/facets.html]].
 
-!IDEA-Plugin-Jangaroo-Language-Modules-Facet.png(Jangaroo Facet lets you edit compiler settings)!
+![Jangaroo Facet lets you edit compiler settings](IDEA-Plugin-Jangaroo-Language-Modules-Facet.png)
 
-!IDEA-Plugin-Jangaroo-Language-Facets.png(You can see all Jangaroo Facets at once)!
+![You can see all Jangaroo Facets at once](IDEA-Plugin-Jangaroo-Language-Facets.png)
 
 On the right-hand side, you can inspect the Jangaroo compiler settings this facet has stored for the corresponding module. These correspond to the [[command line switches of the ActionScript-to-JavaScript compiler|http://www.jangaroo.net/documentation/compiler/cli.html]]. Most importantly, the "Output directory" can be checked and modified here.
 
@@ -132,7 +132,7 @@ Each Jangaroo module, i.e. each IDEA module with a Jangaroo facet, produces so-c
 
 Starting with version 10, IDEA has adopted Maven's notion of an _artifact_. An artifact is a file that contains the assembled module output. Again in the "Project Structure" dialog, IDEA shows a list of all the project's artifacts when selecting "Artifacts" on the left-hand side. For every Web module, IDEA automatically creates two artifacts: one of type "Web Application: Exploded" ("war exploded"), the other of type "Web Application: Archived" ("war"). The latter is nothing but a ZIP of the former one. When you select the exploded Web application artifact, IDEA shows you the "recipe" from which module packaging output the artifacts is assembled (see screen shot). So here you can see which resources and compilation results from Jangaroo library modules are copied into the Web application output.
 
-!IDEA-Plugin-Jangaroo-Language-Modules-Artifact.png(Inspecting a Jangaroo Artifact)!
+![Inspecting a Jangaroo Artifact](IDEA-Plugin-Jangaroo-Language-Modules-Artifact.png)
 
 One important control in this dialog is the check box labeled "Build on make". The Jangaroo Language IDEA plugin checks this option by default for every Jangaroo application module (i.e. a Web module that also has a Jangaroo facet). Otherwise, invoking "Make Project" (`Strg-F9`) after changing Jangaroo code in a library module would not have any effect on the deployed Web application!
 

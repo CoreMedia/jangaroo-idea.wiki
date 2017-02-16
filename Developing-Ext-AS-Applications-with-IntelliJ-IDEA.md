@@ -1,4 +1,4 @@
-# Developing Ext AS Applications with IntelliJ IDEA
+# Developing Ext AS 3.4 Applications with IntelliJ IDEA
 
 Ext AS language and tools are described on the [Jangaroo Tools Wiki Ext AS page](/CoreMedia/jangaroo-tools/wiki/Ext-AS).
 Here, we describe how to use IntelliJ IDEA Ultimate Edition as IDE for Ext AS development.

@@ -1,5 +1,13 @@
 ## Jangaroo 0.9 IDEA Plugin Release Notes
 
+### Version 0.36
+
+03/15/2017
+
+Eventually: IDEA 2016 compatibility!
+
+[fixed issues](http://jangaroo.myjetbrains.com/youtrack/issues/IDEA?q=Fix+versions%3A+0.9-0.36)
+
 ### Version 0.35
 
 11/23/2015

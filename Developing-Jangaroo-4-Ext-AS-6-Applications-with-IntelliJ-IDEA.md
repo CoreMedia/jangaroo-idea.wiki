@@ -26,19 +26,7 @@ Select "Jangaroo 4" and hit the "Download and Install" button. You will have to 
 
 This process always installs the latest version of the Jangaroo 4 IDEA plugin. IDEA should check for updates regularly, but you can also do so manually by going to IDEA's plugins manager again and checking the state of "Jangaroo 4".
 
-### Setup "FlExt AS SDK"
-
-After IDEA has restarted, there is one more step necessary to activate MXML support. For MXML to work in Flash/Flex modules, IDEA requires a Flex SDK to be present. As we do not want a _real_ Flex SDK, the Jangaroo plugin comes with a _fake_ Flex SDK. This is how you activate this SDK:
-
-1. Open "Project Structure | Platform Settings | SDKs".
-2. Click the "+" button ("Add New SDK"), then "Flex/AIR SDK" (**not** Jangaroo SDK!).
-3. In the "Select the Home Directory for Flex/AIR SDK" dialog that opens, find the directory where Jangaroo 4 IDEA Plugin has been installed. This is usually the sub-directory `config/plugins/jangaroo-4` of the IntelliJ IDEA configuration directory. More information on locating IDEA's `plugins` directory on different OSs can be found on [this IDEA support page](https://intellij-support.jetbrains.com/hc/en-us/articles/206544519-Directories-used-by-the-IDE-to-store-settings-caches-plugins-and-logs). Then, select the sub-directory `FlExtAs` and click "OK".
-![Selecting the Home Directory of FlExt AS SDK](IDEA-Plugin-Jangaroo-4-FlExt-AS-SDK-1.png)
-4. To make IDEA believe that the fake Flex SDK is real, a library called `playerglobal.swc` must be part of the SDK. However, after IDEA has accepted the SDK, this library is actually not needed any longer and may even cause trouble, so please remove the library. Select it and click the "-" button ("Remove").
-![Removing the 'playerglobal.swc' library](IDEA-Plugin-Jangaroo-4-FlExt-AS-SDK-2.png)
-5. Confirm the new FlExt AS SDK by hitting the "OK" button. 
-
-Only after having installed the plugin and having configured the "FlExt AS SDK", Jangaroo Maven project can be imported into IDEA successfully. Without the plugin, IDEA does not choose the correct module type (Flash/Flex module) and fails to import libraries and dependencies correctly.
+Only after having installed the plugin, Jangaroo Maven project can be imported into IDEA successfully. Without the plugin, IDEA does not choose the correct module type (Flash/Flex module) and fails to import libraries and dependencies correctly.
 
 ## Setting up the Demo Jangaroo Maven Project
 

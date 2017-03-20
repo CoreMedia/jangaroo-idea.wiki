@@ -1,9 +1,10 @@
 # Developing Ext AS 3.4 Applications with IntelliJ IDEA
 
 Ext AS language and tools are described on the [Jangaroo Tools Wiki Ext AS page](/CoreMedia/jangaroo-tools/wiki/Ext-AS).
-Here, we describe how to use IntelliJ IDEA Ultimate Edition as IDE for Ext AS development.
+For Ext AS 6 / Jangaroo 4 (used by CoreMedia LiveContext 3 and CMS 9), please refer to the [[Jangaroo-4-specific page|Developing Jangaroo 4 Ext AS 6 Applications with IntelliJ IDEA]]. 
+Here, we describe how to use IntelliJ IDEA Ultimate Edition as IDE for Ext AS 3.4 / Jangaroo 1 + 2 development.
 
-Ext AS consists of two main aspects: Wrting your Ext JS code in ActionScript to create an application from code, and writing declarative components in a new XML language called EXML instead of JSON. Both pursue the goal of stronger (static) typing, allowing to provide much better tool support (code completion, documentation lookup, code navigation, error and potential bug analysis).
+Ext AS consists of two main aspects: Writing your Ext JS code in ActionScript to create an application from code, and writing declarative components in a new XML language called EXML instead of JSON. Both pursue the goal of stronger (static) typing, allowing to provide much better tool support (code completion, documentation lookup, code navigation, error and potential bug analysis).
 
 ## Developing an Ext JS Application in ActionScript
 

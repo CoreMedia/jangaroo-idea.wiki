@@ -1,6 +1,6 @@
 # Developing Jangaroo 2 Applications with IntelliJ IDEA
 
-This page documents how the Jangaroo IDEA plugins support developing JavaScript applications in ActionScript. For additional information on how Ext AS / EXML development is supported, see [[Developing Ext AS Applications with IntelliJ IDEA]]. For general information on Jangaroo and IDEA, see [[Home]].
+This page documents how the Jangaroo IDEA plugins support developing JavaScript applications in ActionScript with Jangaroo 1 and 2. For Jangaroo 4 (used by CoreMedia LiveContext 3 and CMS 9), please refer to the [[Jangaroo-4-specific page|Developing Jangaroo 4 Ext AS 6 Applications with IntelliJ IDEA]]. For additional information on how Ext AS / EXML development is supported, see [[Developing Ext AS Applications with IntelliJ IDEA]]. For general information on Jangaroo and IDEA, see [[Home]].
 
 ## Plugin Features
 

@@ -93,8 +93,8 @@ The IDEA Web Help contains extensive documentation of the [[Maven Projects Tool 
 Rebuilding the whole project on every change is quite cumbersome and takes too long. This is where IDEA's incremental build process comes in. It is invoked by "Build | Make project" or by the keyboard shortcut `Strg+F9`. While on first invocation, an IDEA build run may not seem much faster than the Maven one, every following "Make Project" only compiles files that have been changed, resulting in a very fast turn-around!
 
 In detail, the Jangaroo 4 IDEA plugin adds support for two things that happen when you build via IDEA:
-1. For each changed `*.as`, `*.mxml`, or `*.properties` file under a source root of a module with a Jangaroo facet, Jangaroo's Flex-to-JavaScript compiler is invoked and creates or updates the corresponding JavaScript files in the module output directory set in the Jangaroo Facet.
-2. For each module in which at least one file has been changed, the concatenated, minified module script file is rebuilt, which is then used by Sencha Cmd.
+* For each changed `*.as`, `*.mxml`, or `*.properties` file under a source root of a module with a Jangaroo facet, Jangaroo's Flex-to-JavaScript compiler is invoked and creates or updates the corresponding JavaScript files in the module output directory set in the Jangaroo Facet.
+* For each module in which at least one file has been changed, the concatenated, minified module script file is rebuilt, which is then used by Sencha Cmd.
 
 _TODO_: Overview of Sencha build process
 

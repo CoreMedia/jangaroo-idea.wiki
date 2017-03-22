@@ -112,4 +112,10 @@ There are two views on the project's (Jangaroo) facets: One is opened by selecti
 
 On the right side, you can inspect the Jangaroo compiler settings this facet has stored for the corresponding module. These correspond to the [[command line switches of the ActionScript-to-JavaScript compiler|http://www.jangaroo.net/documentation/compiler/cli.html]]. Most importantly, the "Output directory" can be checked and modified here.
 
-Note that reimporting the Maven project from which these settings were imported overwrites your changes. Thus, the preferred way to change settings is to edit your `pom.xml`. IDEA provides very good assistance for editing a Maven POM: code completion (`Strg-Space`), documentation lookup (`Strg-Q`), error detection (red markers) and so on. IDEA will automatically do a Maven reimport when a `pom.xml` is changed, unless you did not check "Import Maven projects automatically". In that case, after editing a `pom.xml`, a yellow banner will appear, where you can click a link to reimport. Last resort is to click the yellow refresh button in the "Maven Projects" window ("Force Reimport All Maven Projects").
+Note that reimporting the Maven project from which these settings were imported overwrites your changes. Thus, the preferred way to change settings is to edit your `pom.xml` file. IDEA provides very good assistance for editing a Maven POM, for example:
+
+* Code completion (`Strg-Space`)
+* Documentation lookup (`Strg-Q`) 
+* Error detection (red markers)
+
+IDEA will automatically do a Maven reimport when a `pom.xml` file is changed, unless you did not check "Import Maven projects automatically". In that case, after editing a `pom.xml` file, a yellow banner will appear, where you can click a link to reimport. Last resort is to click the yellow refresh button in the "Maven Projects" window ("Force Reimport All Maven Projects").

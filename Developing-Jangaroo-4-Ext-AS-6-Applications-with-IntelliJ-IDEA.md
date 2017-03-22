@@ -51,15 +51,15 @@ Alternatively, download the project sources from GitHub:
 For importing a Jangaroo Maven Project, you have two options: either use IDEA's "New Project" wizard, or select "File | Open Project...". While the "New Project" wizard gives you more control over the import settings, the latter option is much faster, as it simply lets you chose the directory containing the `pom.xml`. After confirming that you want to "Open as project" (not "as file"), IDEA opens the project without further ado.
 
 If you like more control, proceed as follows.
-* "File | New | Project from Existing Sources..."
-* In the dialog "Select File or Directory to Import", chose to your local project directory and hit "OK".
-* Select "Import project from external model", then select "Maven", "Next >"
-* Check "Search for projects recursively" and "Import Maven projects automatically".
+1. "File | New | Project from Existing Sources..."
+2. In the dialog "Select File or Directory to Import", chose to your local project directory and hit "OK".
+3. Select "Import project from external model", then select "Maven", "Next >"
+4. Check "Search for projects recursively" and "Import Maven projects automatically".
   If you have not used Maven from IDEA before, you may have to set "Environment settings...".
   Then, "Next >"
-* Usually, no special Maven profiles need to be selected. "Next >"
-* The (only) Maven project `net.jangaroo.extas.examples:jangaroo-ext-as-examples:0.1-SNAPSHOT` is already preselected. "Next >"
-* "Name" and "Project file location" can also be kept as-is. "Finish"
+5. Usually, no special Maven profiles need to be selected. "Next >"
+6. The (only) Maven project `net.jangaroo.extas.examples:jangaroo-ext-as-examples:0.1-SNAPSHOT` is already preselected. "Next >"
+7. "Name" and "Project file location" can also be kept as-is. "Finish"
 
 IDEA imports the project and updates its indexes.
 

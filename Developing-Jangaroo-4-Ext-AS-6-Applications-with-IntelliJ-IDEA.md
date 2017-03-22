@@ -7,7 +7,7 @@ This page documents how the Jangaroo IDEA plugins support developing JavaScript 
 Since Jangaroo 4 uses ActionScript and MXML in a way that is compatible with Apache Flex, you take advantage of IDEA's excellent Flex-support. All the Jangaroo 4 IDEA Plugin has to do is "convince" IDEA to treat Jangaroo code as Flex code and to integrate the Jangaroo compiler.  To do so, "Jangaroo 4" extends IDEA in the following aspects:
 * **Adapted Maven import:** IDEA can import Maven projects, but does not know about Jangaroo's Maven extensions. The Jangaroo plugin makes IDEA treat Jangaroo modules like Flex modules, adds support for dependencies between Jangaroo modules and automatically configures the Jangaroo compiler.
 * **Incremental compile:** while you could just invoke Maven to compile your Jangaroo classes, IDEA offers much more elegant and faster compiler support. The plugin integrates the Jangaroo compiler into IDEA's incremental build process, so that only changed files are recompiled. This results in a much faster turn-around.
-* **Jangaroo configuration UI:** IDEA can be extended by so-called _facets_ to let you edit module settings for new languages or tools. The Jangaroo plugin add such a facet for the ActionScript-to-JavaScript compiler.
+* **Jangaroo configuration UI:** IDEA can be extended by so-called _facets_ to let you edit module settings for new languages or tools. The Jangaroo plugin adds such a facet for the ActionScript-to-JavaScript compiler.
 * **Jangaroo SDK:**  supports the configuration of different versions of Jangaroo Tools 4+, extending IDEA by a custom SDK type.
 
 ## Installation

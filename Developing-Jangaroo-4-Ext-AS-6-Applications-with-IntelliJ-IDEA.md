@@ -30,7 +30,7 @@ Only after having installed the plugin, Jangaroo Maven projects can be imported 
 
 ## Setting up the Demo Jangaroo Maven Project
 
-To have a project to start with, we use the Jangaroo Ext AS Examples project available on GitHub. For the following steps, you need to have a git client installed and git enabled in IDEA. If you have neither, you can also download the project files as a `zip`, unpack to a local directory and import manually.
+To have a project to start with, we use the Jangaroo Ext AS Examples project available on GitHub. For the following steps, you need to have a Git client installed and Git enabled in IDEA. If you have neither, you can also download the project files as a `zip`, unpack to a local directory and import manually.
 
 ### Cloning from GitHub
 

@@ -79,7 +79,12 @@ You can now open the file `jangaroo-ext-as-examples/hello-world-1-webapp/target/
 
 After changing any source file, you can rebuild the whole project via Maven and reload the application in the browser. Of course, this takes too long for frequent turn-around, so we'll present a much faster solution later.
 
-If you run some Maven goal(s) over and over again, it comes in handy that IDEA lets you store this call in a "Run Configuration". Just right-click the desired goal and chose "Create '<goal>'...". In the dialog that appears, you can do all kinds of Maven settings corresponding to command line options of the `mvn` tool, but for now, just confirm by clicking "OK". The new Run Configuration appears in drop down box in the center of the top toolbar. The green arrow next to it re-runs the currently selected Run Configuration, here, your Maven build, and can be invoked with the keyboard shortcut `Shift+F10`.
+If you run some Maven goal(s) over and over again, it comes in handy that IDEA lets you store this call in a "Run Configuration":
+
+1. Just right-click the desired goal and chose "Create '<goal>'...". 
+2. In the dialog that appears, you can do all kinds of Maven settings corresponding to command line options of the `mvn` tool, but for now, just confirm by clicking "OK". 
+
+The new Run Configuration appears in the drop down box in the center of the top toolbar. The green arrow next to it re-runs the currently selected Run Configuration, here, your Maven build, and can be invoked with the keyboard shortcut `Shift+F10`.
 
 The IDEA Web Help contains extensive documentation of the [[Maven Projects Tool Window|http://www.jetbrains.com/idea/webhelp/maven-projects-tool-window.html]], which also covers creating Run Configurations.
 

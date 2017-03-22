@@ -20,7 +20,7 @@ The _Jangaroo 4_ plugin can be installed as usual using the IDEA plugin manager.
 
 Invoke IDEA's plugin manager, either through the button on the top right of the welcome screen, or through "File | Settings | Plugins". In the plugin manager, click on "Browse repositories..." and search for "Jangaroo 4".
 
-Select "Jangaroo 4" and hit the "Download and Install" button. You will have to restart IDEA for the plugin to install.
+Select "Jangaroo 4" and hit the "Download and Install" button. Restart IDEA for the installation of the plugin.
 
 ![Installing the Jangaroo 4 plugin in IntelliJ IDEA 2016.3](IDEA-Plugin-Jangaroo-4-install.png)
 

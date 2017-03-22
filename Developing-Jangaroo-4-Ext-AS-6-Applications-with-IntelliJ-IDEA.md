@@ -26,7 +26,7 @@ Select "Jangaroo 4" and hit the "Download and Install" button. You will have to 
 
 This process always installs the latest version of the Jangaroo 4 IDEA plugin. IDEA should check for updates regularly, but you can also do so manually by going to IDEA's plugins manager again and checking the state of "Jangaroo 4".
 
-Only after having installed the plugin, Jangaroo Maven project can be imported into IDEA successfully. Without the plugin, IDEA does not choose the correct module type (Flash/Flex module) and fails to import libraries and dependencies correctly.
+Only after having installed the plugin, Jangaroo Maven projects can be imported into IDEA successfully. Without the plugin, IDEA does not choose the correct module type (Flash/Flex module) and fails to import libraries and dependencies correctly.
 
 ## Setting up the Demo Jangaroo Maven Project
 

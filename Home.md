@@ -43,7 +43,7 @@ For Jangaroo 2 releases, see [[Release-Notes]].
 ### Jangaroo 4
 
 The new **Jangaroo 4** is tailored for Ext JS development in ActionScript / Flex and thus more closely coupled with
-Ext JS. In theory, it works with any Ext JS 4 and up, but in practice, only _Ext JS 6_ (currently 6.2.1) is fully
+Ext JS. In theory, it works with any Ext JS 4 and up, but in practice, only _Ext JS 6_ (currently 6.2.0 up to 6.5.3) is fully
 supported.
 
 Instead of EXML, a subset of the declarative _Apache Flex_ UI language _MXML_ is used and compiled (almost) directly
